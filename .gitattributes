@@ -15,3 +15,5 @@ tests/test_bridge_recovery.py -text
 # Local import provenance and generated browser identity use exact LF source bytes.
 docs/import/** text eol=lf
 scripts/*.mjs text eol=lf
+# Exported Databricks notebook: keep it out of GitHub's language stats so the repo shows as Python.
+databricks/*.ipynb linguist-vendored
